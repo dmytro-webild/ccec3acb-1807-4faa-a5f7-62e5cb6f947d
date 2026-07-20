@@ -6,14 +6,14 @@
 :root {
   /* @colorThemes/lightTheme/grayNavyBlue */
   --background: #000000;
-  --card: #0a0a0a;
+  --card: #050505;
   --foreground: #ffffff;
-  --primary-cta: #00ffcc;
+  --primary-cta: #39ff14;
   --primary-cta-text: #000000;
-  --secondary-cta: #1a1a1a;
-  --secondary-cta-text: #ffffff;
-  --accent: #00ffcc;
-  --background-accent: #001a1a;
+  --secondary-cta: #111111;
+  --secondary-cta-text: #39ff14;
+  --accent: #00ffff;
+  --background-accent: #001100;
 
   /* @layout/border-radius/rounded */
   --radius: 0.5rem;
