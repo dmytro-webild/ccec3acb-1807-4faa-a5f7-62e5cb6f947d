@@ -29,16 +29,16 @@ export default function HomePage() {
           imageSrc: "https://storage.googleapis.com/webild/users/user_3GjA1tlOPF9PRacu24SFkUV5Z0D/uploaded-1784474756947-5kmbk751.jpg",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-looks-ai-visualization-dashboard_482257-125112.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-looks-ai-visualization-dashboard_482257-125112.jpg?_wi=1",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-modern-technology-background-with-digital-particles-design_1048-15444.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-modern-technology-background-with-digital-particles-design_1048-15444.jpg?_wi=1",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/view-computer-monitor-display_23-2150757399.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-computer-monitor-display_23-2150757399.jpg?_wi=1",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/programming-background-with-person-working-with-codes-computer_23-2150010120.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/programming-background-with-person-working-with-codes-computer_23-2150010120.jpg?_wi=1",
         },
       ]}
       textAnimation="slide-up"
@@ -53,7 +53,7 @@ export default function HomePage() {
       quote="TheBlackGoat transforms fragmented digital footprints into actionable intelligence. We are dedicated to providing the most precise and comprehensive search tools in the OSINT landscape."
       author="Chief Intelligence Officer"
       role="TheBlackGoat Founder"
-      imageSrc="http://img.b2bpic.net/free-photo/data-center-software-developer-looks-ai-visualization-dashboard_482257-125112.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/data-center-software-developer-looks-ai-visualization-dashboard_482257-125112.jpg?_wi=2"
       textAnimation="fade-blur"
     />
     </SectionErrorBoundary>
@@ -73,7 +73,7 @@ export default function HomePage() {
             "OSINT",
             "Visualization",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-modern-technology-background-with-digital-particles-design_1048-15444.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-modern-technology-background-with-digital-particles-design_1048-15444.jpg?_wi=2",
         },
         {
           title: "Real-time Threat Monitoring",
@@ -82,7 +82,7 @@ export default function HomePage() {
             "Security",
             "Alerts",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/view-computer-monitor-display_23-2150757399.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-computer-monitor-display_23-2150757399.jpg?_wi=2",
         },
         {
           title: "Deep Web Exploration",
@@ -91,7 +91,7 @@ export default function HomePage() {
             "DeepWeb",
             "Crawling",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/programming-background-with-person-working-with-codes-computer_23-2150010120.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/programming-background-with-person-working-with-codes-computer_23-2150010120.jpg?_wi=2",
         },
       ]}
       textAnimation="slide-up"
